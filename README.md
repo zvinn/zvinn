@@ -100,7 +100,7 @@
     </td>
     <td width="50%" valign="top">
       <h3 align="center">📱 <a href="https://zvinn.github.io/fixsy-flutter/">Fixsy Mobile App</a></h3>
-      <p align="center">Cross-platform iOS & Android mobile application built with Flutter, Provider, Firebase, and Clean Architecture. Includes live tracking, offline sync, tech dashboard, and admin panel.</p>
+      <p align="center">Cross-platform iOS & Android mobile application built with Flutter, Provider and Riverpod, Firebase, and Clean Architecture. Includes live tracking, offline sync, tech dashboard, and admin panel.</p>
       <p align="center">
         <a href="https://zvinn.github.io/fixsy-flutter/"><img src="https://img.shields.io/badge/Live_Demo-Try_in_Browser-2ea44f?logo=googlechrome&logoColor=white" /></a>
         <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white" />
