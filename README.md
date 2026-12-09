@@ -77,9 +77,10 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">💻 <a href="https://github.com/zvinn/a-plus-laptops">A Plus+ Laptops & ERP</a></h3>
+      <h3 align="center">💻 <a href="https://a-plus-laptops.vercel.app/">A Plus+ Laptops & ERP</a></h3>
       <p align="center">Full-featured E-Commerce and Enterprise Resource Planning platform. Includes complete Admin ERP suite, AI Concierge, and 100% Vitest & Cypress test coverage.</p>
       <p align="center">
+        <a href="https://a-plus-laptops.vercel.app/"><img src="https://img.shields.io/badge/Vercel_Live-00C7B7?logo=vercel&logoColor=white" /></a>
         <img src="https://img.shields.io/badge/React_18-20232A?logo=react&logoColor=61DAFB" />
         <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" />
         <img src="https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white" />
@@ -98,12 +99,13 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">📱 <a href="https://github.com/zvinn/fixsy-flutter">Fixsy Mobile App</a></h3>
-      <p align="center">Cross-platform iOS & Android mobile application built with Flutter, Riverpod, and Clean Architecture. Includes live tracking, in-app chat, and NestJS microservice.</p>
+      <h3 align="center">📱 <a href="https://zvinn.github.io/fixsy-flutter/">Fixsy Mobile App</a></h3>
+      <p align="center">Cross-platform iOS & Android mobile application built with Flutter, Provider, Firebase, and Clean Architecture. Includes live tracking, offline sync, tech dashboard, and admin panel.</p>
       <p align="center">
+        <a href="https://zvinn.github.io/fixsy-flutter/"><img src="https://img.shields.io/badge/Live_Demo-Try_in_Browser-2ea44f?logo=googlechrome&logoColor=white" /></a>
         <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white" />
         <img src="https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white" />
-        <img src="https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black" />
       </p>
     </td>
   </tr>
@@ -169,4 +171,4 @@
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
-<!-- Last active: 2026-11-19 -->
+<!-- Last active: 2026-12-09 -->
